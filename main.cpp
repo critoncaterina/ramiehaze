@@ -34,20 +34,36 @@ void integer_sqrt() {
     (void)root;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int vivid_boulder();
-extern "C" void calm_ember();
-extern "C" void clever_canyon();
-extern "C" void swift_haven();
-extern "C" void amber_canyon();
+extern "C" void noble_kite();
+extern "C" void verdant_delta();
 
 int main() {
     fibonacci_step();
     cube_value();
     reverse_digits();
     integer_sqrt();
-    calm_ember();
-    clever_canyon();
-    swift_haven();
-    amber_canyon();
+    greatest_divisor();
+    count_multiples();
+    noble_kite();
+    verdant_delta();
     return vivid_boulder();
 }
