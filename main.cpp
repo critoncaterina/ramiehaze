@@ -57,11 +57,30 @@ void absolute_diff() {
     (void)diff;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int vivid_boulder();
-extern "C" void lunar_ember();
-extern "C" void cobalt_delta();
-extern "C" void noble_canyon();
-extern "C" void verdant_hollow();
+extern "C" void still_thorn();
+extern "C" void cedar_cove();
+extern "C" void still_grove();
+extern "C" void misty_ember();
 
 int main() {
     cube_value();
@@ -71,9 +90,11 @@ int main() {
     fibonacci_step();
     gcd_triple();
     absolute_diff();
-    lunar_ember();
-    cobalt_delta();
-    noble_canyon();
-    verdant_hollow();
+    greatest_divisor();
+    count_spaces();
+    still_thorn();
+    cedar_cove();
+    still_grove();
+    misty_ember();
     return vivid_boulder();
 }
