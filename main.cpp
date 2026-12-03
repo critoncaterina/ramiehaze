@@ -32,20 +32,38 @@ void count_multiples() {
     (void)count;
 }
 
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
 extern "C" int vivid_boulder();
-extern "C" void amber_marble();
-extern "C" void silver_thicket();
-extern "C" void serene_spruce();
-extern "C" void lunar_bridge();
+extern "C" void golden_crescent();
+extern "C" void prime_prism();
 
 int main() {
     cube_value();
     reverse_digits();
     integer_sqrt();
     count_multiples();
-    amber_marble();
-    silver_thicket();
-    serene_spruce();
-    lunar_bridge();
+    fibonacci_step();
+    greatest_divisor();
+    golden_crescent();
+    prime_prism();
     return vivid_boulder();
 }
