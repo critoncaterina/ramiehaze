@@ -42,16 +42,6 @@ void fibonacci_step() {
     (void)f1;
 }
 
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
-}
-
 void gcd_triple() {
     int a = 24, b = 36, c = 60;
     int g = a;
@@ -68,8 +58,10 @@ void absolute_diff() {
 }
 
 extern "C" int vivid_boulder();
-extern "C" void silver_cove();
-extern "C" void calm_haven();
+extern "C" void lunar_ember();
+extern "C" void cobalt_delta();
+extern "C" void noble_canyon();
+extern "C" void verdant_hollow();
 
 int main() {
     cube_value();
@@ -77,10 +69,11 @@ int main() {
     integer_sqrt();
     count_multiples();
     fibonacci_step();
-    greatest_divisor();
     gcd_triple();
     absolute_diff();
-    silver_cove();
-    calm_haven();
+    lunar_ember();
+    cobalt_delta();
+    noble_canyon();
+    verdant_hollow();
     return vivid_boulder();
 }
