@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void cube_value() {
     int x = 7;
     int cube = x * x * x;
@@ -34,16 +24,6 @@ void integer_sqrt() {
     (void)root;
 }
 
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
-}
-
 void count_multiples() {
     int count = 0;
     for (int i = 1; i <= 100; ++i) {
@@ -53,17 +33,19 @@ void count_multiples() {
 }
 
 extern "C" int vivid_boulder();
-extern "C" void noble_kite();
-extern "C" void verdant_delta();
+extern "C" void amber_marble();
+extern "C" void silver_thicket();
+extern "C" void serene_spruce();
+extern "C" void lunar_bridge();
 
 int main() {
-    fibonacci_step();
     cube_value();
     reverse_digits();
     integer_sqrt();
-    greatest_divisor();
     count_multiples();
-    noble_kite();
-    verdant_delta();
+    amber_marble();
+    silver_thicket();
+    serene_spruce();
+    lunar_bridge();
     return vivid_boulder();
 }
