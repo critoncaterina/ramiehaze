@@ -52,9 +52,24 @@ void greatest_divisor() {
     (void)a;
 }
 
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
 extern "C" int vivid_boulder();
-extern "C" void golden_crescent();
-extern "C" void prime_prism();
+extern "C" void silver_cove();
+extern "C" void calm_haven();
 
 int main() {
     cube_value();
@@ -63,7 +78,9 @@ int main() {
     count_multiples();
     fibonacci_step();
     greatest_divisor();
-    golden_crescent();
-    prime_prism();
+    gcd_triple();
+    absolute_diff();
+    silver_cove();
+    calm_haven();
     return vivid_boulder();
 }
